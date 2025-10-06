@@ -1,3 +1,9 @@
 # Claude Code設定ファイル（プライベート情報を含むため）
 CLAUDE.md
 AGENTS.md
+
+# 依存関係
+node_modules/
+
+# ロックファイル（npmパッケージライブラリでは除外）
+package-lock.json
